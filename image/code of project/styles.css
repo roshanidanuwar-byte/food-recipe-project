@@ -1,0 +1,30 @@
+header{
+    font-size: 40px;
+    color: rgb(220, 220, 201) ;
+    text-align: center;
+    background-color: maroon;
+}
+body{
+    background-color:rgb(220, 220, 201);
+    width: 100vw;
+    margin: auto;
+}
+.center-img {
+    display: block;
+    margin: auto;
+}
+p{
+    font-size: 30px;    
+    text-align: center;
+}
+footer{
+    font-size: 30px;
+    color: rgb(220, 220, 201) ;
+    text-align: center;
+    background-color: maroon;
+}
+.list{
+    column-count: 2;
+    column-gap: 40px;
+    row-gap: 20px;
+}
